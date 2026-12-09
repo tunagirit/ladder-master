@@ -2,7 +2,8 @@
   <img src="icons/icon-192.png" width="104" alt="Ladder Master" />
 </p>
 
-<h1 align="center">⚡ Ladder Master</h1>
+<h1 align="center">ladder master</h1>
+<p align="center"><sub><b>BY RENSTEK</b></sub></p>
 
 <p align="center">
   <b>A PLC ladder logic puzzle game for your phone.</b><br/>
@@ -10,11 +11,11 @@
 </p>
 
 <p align="center">
-  <a href="https://tunagirit.github.io/ladder-master/"><img src="https://img.shields.io/badge/▶_Play_now-00c853?style=for-the-badge" alt="Play now"></a>
+  <a href="https://tunagirit.github.io/ladder-master/"><img src="https://img.shields.io/badge/▶_Play_now-F26A1B?style=for-the-badge" alt="Play now"></a>
   &nbsp;
-  <img src="https://img.shields.io/badge/version-v1.2.2-1e88e5?style=for-the-badge" alt="v1.2.2">
+  <img src="https://img.shields.io/badge/version-v1.2.3-111214?style=for-the-badge" alt="v1.2.3">
   &nbsp;
-  <img src="https://img.shields.io/badge/levels-10%2C000-ff9800?style=for-the-badge" alt="10,000 levels">
+  <img src="https://img.shields.io/badge/levels-10%2C000-F26A1B?style=for-the-badge" alt="10,000 levels">
 </p>
 
 <p align="center">
@@ -60,6 +61,7 @@ No experience needed: a short intro explains what a PLC is, and every new instru
 | 🏭 **Real machines** | Conveyors, pistons, filling and paint stations, tanks, ovens — plus motors, star-delta starters, forward/reverse hoists, garage doors, lifts, car parks, car washes, two-hand presses, greenhouses, pump stations and home alarms. |
 | 🧠 **S7-200 style PLC** | Contacts, coils, Set/Reset, edge detection, timers (TON/TOF/TONR), counters (CTU/CTD), compare, move & math, shift, byte logic, 7-segment and real-time clock. |
 | 📱 **Made for phones** | Drag & drop editor, haptics, spring animations, Material 3 Expressive design, light & dark themes. |
+| 🧡 **By Renstek** | Ideas, bug reports, collaboration: [@renstekk](https://instagram.com/renstekk) · [info@renstek.com](mailto:info@renstek.com) |
 | ☁️ **Account & leaderboard** | Sign in to back up your solutions and compete. Scores are calculated on the server, so they can't be faked. |
 | 📴 **Works offline** | Install it as an app; it runs without internet. |
 
@@ -97,6 +99,7 @@ Hiç bilmiyorsan sorun yok: kısa bir tanıtım PLC'nin ne olduğunu anlatır, h
 | 🏭 **Gerçek makineler** | Konveyör, piston, dolum ve boya istasyonu, tank, fırın — ayrıca motor, yıldız-üçgen, ileri-geri vinç, garaj kapısı, asansör, otopark, oto yıkama, çift el pres, sera, pompa istasyonu ve ev alarmı. |
 | 🧠 **S7-200 tarzı PLC** | Kontak, bobin, Set/Reset, kenar algılama, zamanlayıcılar (TON/TOF/TONR), sayıcılar (CTU/CTD), karşılaştırma, taşıma ve matematik, kaydırma, bayt mantığı, 7-segment ve gerçek zaman saati. |
 | 📱 **Telefon için** | Sürükle-bırak editör, titreşim, yaylı animasyonlar, Material 3 Expressive tasarım, açık ve koyu tema. |
+| 🧡 **Renstek imzalı** | Öneri, hata bildirimi, iş birliği: [@renstekk](https://instagram.com/renstekk) · [info@renstek.com](mailto:info@renstek.com) |
 | ☁️ **Hesap ve liderlik** | Giriş yap, çözümlerin yedeklensin, sıralamada yarış. Puan sunucuda hesaplanır, sahtesi yapılamaz. |
 | 📴 **İnternetsiz çalışır** | Uygulama olarak yükle, internet olmadan da oyna. |
 
@@ -104,6 +107,11 @@ Hiç bilmiyorsan sorun yok: kısa bir tanıtım PLC'nin ne olduğunu anlatır, h
 **https://tunagirit.github.io/ladder-master/** — telefonunun tarayıcısında aç, *Uygulamayı yükle* ile ana ekrana ekle.
 
 ---
+
+<p align="center">
+  <img src="icons/renstek.svg" width="28" alt="Renstek"><br/>
+  <b>Made by Renstek</b> · <a href="https://instagram.com/renstekk">Instagram @renstekk</a> · <a href="mailto:info@renstek.com">info@renstek.com</a>
+</p>
 
 <p align="center">
   © 2026 tunagirit · <b>All rights reserved / Tüm hakları saklıdır.</b><br/>

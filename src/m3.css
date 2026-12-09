@@ -357,3 +357,21 @@ body.dragging,body.dragging *{cursor:grabbing!important}
 .tsec .t{margin:6px 0 0}
 .tour .tbody,.tsec{text-align:left}
 .tlist>div>.pal{flex:0 0 54px;width:54px;height:40px;pointer-events:none}
+
+/* ===== v1.2.3: Renstek marka kimliği ===== */
+.mm-logo{display:flex;align-items:center;gap:clamp(10px,2.4vw,16px);margin-top:4px}
+.mm-logo .lm-ic{width:clamp(46px,7.5dvh,64px);height:clamp(46px,7.5dvh,64px);flex:0 0 auto;border-radius:22%;box-shadow:0 8px 22px rgba(242,106,27,.28)}
+.mm-wm{white-space:nowrap;font:800 min(clamp(30px,5.6dvh,52px),9.4vw)/.95 var(--font);letter-spacing:-1.6px;color:var(--md-onSurface);font-variation-settings:"wdth" 100,"opsz" 144}
+.mm-by{font:600 clamp(11px,1.6dvh,14px) ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.32em;color:var(--md-onSurfaceVariant);margin-top:6px;opacity:.85}
+.mm-title{display:none}
+.byren{display:flex;flex-direction:column;align-items:center;gap:4px;margin:2px 0}
+.rn-row{display:flex;align-items:center;gap:8px}
+.rn-ic{width:22px;height:22px;flex:0 0 auto}
+.rn-wm{font:800 17px var(--font);letter-spacing:-.4px;color:var(--md-onSurface)}
+.rn-v{font:600 11.5px var(--font);color:var(--md-onSurfaceVariant);opacity:.8;margin-left:6px}
+.rn-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 10px}
+.rn-l{display:inline-flex;align-items:center;gap:4px;font:600 12px var(--font);color:var(--md-primary);text-decoration:none;padding:4px 8px;border-radius:999px;background:color-mix(in srgb,var(--md-primary) 12%,transparent)}
+.rn-l .ms{font-size:16px}
+.rn-card{background:var(--md-surfaceContainerLow);border-radius:20px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.rn-card .rn-ic{width:30px;height:30px} .rn-card .rn-wm{font-size:22px} .rn-card .rn-links{justify-content:flex-start} .rn-card .rn-v{margin-left:0}
+.rn-card .t{margin:0}

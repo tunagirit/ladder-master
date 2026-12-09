@@ -1,3 +1,11 @@
+/* v1.2.3: Renstek marka logoları + iletişim */
+const LOGO_LM=`<svg class="lm-ic" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#F26A1B"/><g transform="translate(2 -4)"><g fill="#fff"><rect x="14" y="34" width="51" height="52"/><circle cx="40" cy="22" r="10"/><rect x="34" y="26" width="12" height="9"/><circle cx="78" cy="60" r="10"/><rect x="64" y="54" width="9" height="12"/></g><g stroke="#F26A1B" stroke-width="5.2" stroke-linecap="round" fill="none"><path d="M21 60H34.6M44.4 60H58M34.6 50.5V70M44.4 50.5V70"/></g></g></svg>`;
+const LOGO_REN=`<svg class="rn-ic" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#F26A1B"/><g stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none"><path d="M17 50H38M62 50H83M40 28V72M60 28V72"/></g></svg>`;
+const REN_IG='https://instagram.com/renstekk', REN_MAIL='info@renstek.com';
+function BYREN(compact){
+  const links=`<a class="rn-l" href="${REN_IG}" target="_blank" rel="noopener">${I('photo_camera','sm')}@renstekk</a><a class="rn-l" href="mailto:${REN_MAIL}">${I('mail','sm')}${REN_MAIL}</a>`;
+  return compact?`<div class="byren"><div class="rn-row">${LOGO_REN}<span class="rn-wm">renstek</span><span class="rn-v">Ladder Master ${VERSION}</span></div><div class="rn-links">${links}</div></div>`
+    :`<div class="rn-card"><div class="rn-row">${LOGO_REN}<span class="rn-wm">renstek</span></div><p class="t">${tx('Ladder Master, <b>Renstek</b> tarafından geliştirilir. Öneri, hata bildirimi ve iş birliği için bize yaz.','Ladder Master is made by <b>Renstek</b>. Write to us for ideas, bug reports and collaboration.')}</p><div class="rn-links">${links}</div><div class="rn-v">Ladder Master ${VERSION} · © 2026 Renstek</div></div>`; }
 $('#bClear').onclick=()=>{ if(guard()) return; if(!countBlocks(S.prog)){ toast(tx('Program zaten boş','Program is already empty')); return; }
   card(`<h3>${tx('Programı temizle?','Clear program?')}</h3><p class="t" style="text-align:center">${tx('Tüm satırlar silinecek.','All rungs will be deleted.')}</p><div class="brow"><button class="btn wide" id="n">${tx('İptal','Cancel')}</button><button class="btn dan wide" id="y">${tx('Temizle','Clear')}</button></div>`,e=>{
     if(e.target.id==='y'){ S.prog={rungs:[]}; saveDraft(); renderLadder(); closeAll(); } else if(e.target.id==='n') closeAll(); }); };
@@ -100,7 +108,7 @@ function showMenu(scr,cat,diff){
   const back=t=>`<button class="ib" data-go="${t==='main'&&S.setBack==='game'&&scr==='set'?'game':t}">${I('arrow_back')}</button>`; let h='';
   if(scr==='main'){
     const L=save.last>=0?getLevel(save.last):null;
-    h=`<div class="mm"><div class="mm-hero"><canvas id="mcv"></canvas><div class="mm-title">LADDER<span>MASTER</span></div><div class="mm-sub">${tx('PLC MERDİVEN MANTIĞI BULMACASI','PLC LADDER LOGIC PUZZLE')}</div>
+    h=`<div class="mm"><div class="mm-hero"><canvas id="mcv"></canvas><div class="mm-logo">${LOGO_LM}<div><div class="mm-wm">ladder master</div><div class="mm-by">BY RENSTEK</div></div></div><div class="mm-sub">${tx('PLC MERDİVEN MANTIĞI BULMACASI','PLC LADDER LOGIC PUZZLE')}</div>
     <div class="mm-chips"><div class="pts">${I('bolt','f sm')} ${points()} ${tx('puan','points')}</div>
     <button class="acct" data-go="acct">${me()?`<span class="av2">${esc(me().username[0].toUpperCase())}</span><b>${esc(me().username)}</b>`:I('account_circle')+tx('Giriş yap / Kayıt ol','Sign in / Sign up')}</button></div></div>
     <div class="mm-act"><button class="bigbtn play" data-go="map">${I('play_arrow','f')}${tx('OYNA','PLAY')}</button>
@@ -108,7 +116,7 @@ function showMenu(scr,cat,diff){
     <div class="brow2"><button class="bigbtn" data-go="board">${I('leaderboard')}${tx('Liderlik','Leaderboard')}</button><button class="bigbtn" data-go="prog">${I('insights')}${tx('İlerleme','Progress')}</button></div>
     ${canInstall()?`<button class="bigbtn instb" data-go="install">${I('install_mobile')}${tx('Uygulamayı Yükle','Install App')}</button>`:''}
     <div class="brow3"><button class="bigbtn" data-go="how">${I('help')}${tx('Nasıl Oynanır','How to Play')}</button>
-    <button class="bigbtn" data-go="set">${I('settings')}${tx('Ayarlar','Settings')}</button></div><div class="ver">Ladder Master ${VERSION}</div></div></div>`;
+    <button class="bigbtn" data-go="set">${I('settings')}${tx('Ayarlar','Settings')}</button></div>${BYREN(true)}</div></div>`;
   } else if(scr==='map'){
     h=`<div class="topbar mapbar">${back('main')}<h3>${tx('Yol Haritası','Level Map')}</h3><span class="pp">${I('bolt','f sm')} ${points()}</span></div><div id="road"></div>`;
   } else if(scr==='prog'){
@@ -126,7 +134,8 @@ function showMenu(scr,cat,diff){
     <button class="mi" data-go="snd">${I(save.sound?'volume_up':'volume_off')}<span class="sp" style="text-align:left">${tx('Ses','Sound')}</span><span class="swt ${save.sound?'on':''}"></span></button>
     <button class="mi" data-go="hap">${I('vibration')}<span class="sp" style="text-align:left">${tx('Titreşim','Haptics')}</span><span class="swt ${save.haptic!==false?'on':''}"></span></button>
     <button class="mi" data-go="rst" style="color:var(--md-error)">${I('delete_history')}${tx('Tüm ilerlemeyi sıfırla','Reset all progress')}</button>
-    <div class="ver">Ladder Master ${VERSION}</div>`;
+    <div class="grp">${tx('HAKKINDA','ABOUT')}</div>${BYREN(false)}
+`;
   } else if(scr==='acct'){
     if(me()) h=`<div class="topbar">${back('main')}<h3>${tx('Hesabım','My Account')}</h3></div>
       <div class="prof"><div class="av">${esc(me().username[0].toUpperCase())}</div><b>${esc(me().username)}</b><span>${I('bolt','f sm')} ${points()} ${tx('puan','points')}</span></div>
