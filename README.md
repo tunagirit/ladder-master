@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://tunagirit.github.io/ladder-master/"><img src="https://img.shields.io/badge/▶_Play_now-F26A1B?style=for-the-badge" alt="Play now"></a>
   &nbsp;
-  <img src="https://img.shields.io/badge/version-v1.2.3-111214?style=for-the-badge" alt="v1.2.3">
+  <img src="https://img.shields.io/badge/version-v0.1.0-111214?style=for-the-badge" alt="v0.1.0">
   &nbsp;
   <img src="https://img.shields.io/badge/levels-10%2C000-F26A1B?style=for-the-badge" alt="10,000 levels">
 </p>
