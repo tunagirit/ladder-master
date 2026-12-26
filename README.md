@@ -1,33 +1,29 @@
 <p align="center">
-  <img src="icons/icon-192.png" width="104" alt="Ladder Master" />
-</p>
-
-<h1 align="center">ladder master</h1>
-<p align="center"><sub><b>BY RENSTEK</b></sub></p>
-
-<p align="center">
-  <b>A PLC ladder logic puzzle game for your phone.</b><br/>
-  Program real factory machines — belts, motors, doors, lifts — and watch them come alive.
+  <img src="docs/afis.png" alt="Ladder Master">
 </p>
 
 <p align="center">
-  <a href="https://tunagirit.github.io/ladder-master/"><img src="https://img.shields.io/badge/▶_Play_now-F26A1B?style=for-the-badge" alt="Play now"></a>
+  <a href="https://tunagirit.github.io/ladder-master/"><img src="https://img.shields.io/badge/▶_Play_now-F26B1F?style=for-the-badge" alt="▶ Play now"></a>
   &nbsp;
-  <img src="https://img.shields.io/badge/version-v0.9.9-111214?style=for-the-badge" alt="v0.9.9">
-  &nbsp;
-  <img src="https://img.shields.io/badge/levels-10%2C000-F26A1B?style=for-the-badge" alt="10,000 levels">
+  <a href="https://tunagirit.github.io/ladder-master/"><img src="https://img.shields.io/badge/10,000_levels-111827?style=for-the-badge" alt="10,000 levels"></a>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/Supabase-1F1F1F?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase">
+  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/version-v0.9.9-F26B1F" alt="v0.9.9">
+  <img src="https://img.shields.io/badge/EN_%7C_TR-455a64" alt="EN | TR">
   <a href="https://github.com/tunagirit/ladder-master/actions/workflows/test.yml"><img src="https://github.com/tunagirit/ladder-master/actions/workflows/test.yml/badge.svg" alt="Tests"></a>
-  <img src="https://img.shields.io/badge/PWA-offline-5e35b1" alt="PWA">
-  <img src="https://img.shields.io/badge/lang-EN%20%7C%20TR-546e7a" alt="EN | TR">
   <img src="https://img.shields.io/badge/license-All%20rights%20reserved-b71c1c" alt="All rights reserved">
 </p>
 
-<p align="center">
-  <a href="#english">English</a> · <a href="#türkçe">Türkçe</a>
-</p>
+<p align="center"><a href="#english">English</a> · <a href="#türkçe">Türkçe</a></p>
 
 <p align="center">
   <img src="docs/menu.png" width="200" alt="Main menu">
